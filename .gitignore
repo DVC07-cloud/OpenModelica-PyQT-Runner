@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Simulation temporary outputs
+*.mat
+*.log
+*.csv
+*.c
+*.o
+*.h
